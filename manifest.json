@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "AWS Cognito Security Scanner",
+  "version": "3.0",
+  "description": "Detects AWS Cognito configs and AWS credential risk",
+  "permissions": ["activeTab", "storage", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

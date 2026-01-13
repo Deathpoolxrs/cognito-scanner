@@ -1,0 +1,22 @@
+body {
+  font-family: monospace;
+  width: 320px;
+  padding: 10px;
+}
+
+h2 {
+  margin-top: 0;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+}
+
+#output {
+  margin-top: 10px;
+  background: #f5f5f5;
+  padding: 8px;
+  border-radius: 4px;
+  font-size: 12px;
+}
